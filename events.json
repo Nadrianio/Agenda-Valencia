@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:49+00:00",
+ "updated": "2026-12-09T06:28+00:00",
  "events": [
   {
    "d": "2026-10-07",
@@ -90,7 +90,7 @@
    "s": "seed"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Club Kid",
    "c": "Cine",
@@ -101,7 +101,7 @@
    "x": "V.O. subt. 16:00 · 18:15 · 22:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Club Kid",
    "c": "Cine",
@@ -112,7 +112,7 @@
    "x": "16:00 · 18:20 · V.O. subt. 20:35 · 22:45"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Club Kid",
    "c": "Cine",
@@ -123,7 +123,7 @@
    "x": "16:00 · 18:05 · 20:00 · 22:25"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Desposados",
    "c": "Cine",
@@ -134,7 +134,18 @@
    "x": "16:00 · 17:45 · 22:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "t": "Dune",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "16:00"
+  },
+  {
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Fatherland",
    "c": "Cine",
@@ -145,7 +156,7 @@
    "x": "V.O. subt. 16:00 · 20:15 · 22:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Fatherland",
    "c": "Cine",
@@ -156,7 +167,7 @@
    "x": "16:00 · 20:25"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Hechizo: Bienvenidos a Hexe",
    "c": "Cine",
@@ -167,7 +178,7 @@
    "x": "16:00 · 18:15"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Los Juegos del Hambre: Amanecer en la cosecha",
    "c": "Cine",
@@ -178,7 +189,18 @@
    "x": "16:00 · 17:40 · 19:00 · 20:30 · 22:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "t": "Noche de paz 2",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "16:00 · 18:25 · 20:40 · 22:45"
+  },
+  {
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Ratones al ataque: Operación Navidad",
    "c": "Cine",
@@ -189,7 +211,7 @@
    "x": "16:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Ray Gunn",
    "c": "Cine",
@@ -200,7 +222,7 @@
    "x": "V.O. subt. 16:00 · 20:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Ruega por nosotras",
    "c": "Cine",
@@ -211,7 +233,18 @@
    "x": "Español 16:00 · 19:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "t": "Ruega por nosotras",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "16:00 · 17:45"
+  },
+  {
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Sentido y sensibilidad",
    "c": "Cine",
@@ -222,7 +255,7 @@
    "x": "16:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:00",
    "t": "Wild Horse Nine",
    "c": "Cine",
@@ -233,7 +266,7 @@
    "x": "V.O. subt. 16:00 · 18:00 · 22:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:10",
    "t": "Scrooge y los Fantasmas de la Navidad",
    "c": "Cine",
@@ -244,7 +277,7 @@
    "x": "16:10 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:15",
    "t": "El Blasco",
    "c": "Cine",
@@ -255,7 +288,7 @@
    "x": "16:15"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:15",
    "t": "Forqué. El oficio de hacer cine",
    "c": "Cine",
@@ -266,7 +299,7 @@
    "x": "16:15"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:15",
    "t": "Momonsters. La película de Navidad",
    "c": "Cine",
@@ -277,7 +310,7 @@
    "x": "16:15"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:15",
    "t": "Primavera",
    "c": "Cine",
@@ -288,7 +321,7 @@
    "x": "16:15 · 18:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:20",
    "t": "Ahora los Suegros Son Ellos",
    "c": "Cine",
@@ -299,7 +332,7 @@
    "x": "16:20 · 18:25 · 20:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:20",
    "t": "Hechizo: Bienvenidos a Hexe",
    "c": "Cine",
@@ -310,7 +343,18 @@
    "x": "16:20 · 18:25"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
+   "h": "16:20",
+   "t": "I Want Your Sex",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "16:20 · 22:30"
+  },
+  {
+   "d": "2026-12-09",
    "h": "16:25",
    "t": "Trinidad",
    "c": "Cine",
@@ -321,7 +365,18 @@
    "x": "16:25 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
+   "h": "16:30",
+   "t": "Los rivales de Amziah King",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "16:30"
+  },
+  {
+   "d": "2026-12-09",
    "h": "16:35",
    "t": "Burundanga",
    "c": "Cine",
@@ -332,7 +387,7 @@
    "x": "16:35 · 18:35 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:35",
    "t": "Fatherland",
    "c": "Cine",
@@ -343,7 +398,7 @@
    "x": "16:35 · 18:35 · 22:35 · V.O. subt. 20:25"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:35",
    "t": "La Bola Negra",
    "c": "Cine",
@@ -354,7 +409,7 @@
    "x": "16:35 · 19:35 · V.O. 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:35",
    "t": "Los Juegos del Hambre: Amanecer en la Cosecha",
    "c": "Cine",
@@ -362,10 +417,10 @@
    "p": "",
    "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
    "s": "lys",
-   "x": "16:35 · 18:35 · V.O. subt. 21:35 · 22:35"
+   "x": "16:35 · 18:35 · V.O. subt. 19:35 · 21:35 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "16:45",
    "t": "Desposados",
    "c": "Cine",
@@ -376,7 +431,7 @@
    "x": "16:45 · 18:35 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "17:00",
    "t": "El Director",
    "c": "Cine",
@@ -387,7 +442,7 @@
    "x": "17:00 · 19:35 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "17:00",
    "t": "Ruega por Nosotras",
    "c": "Cine",
@@ -395,10 +450,10 @@
    "p": "",
    "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
    "s": "lys",
-   "x": "17:00 · 19:35 · 22:35"
+   "x": "17:00 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "17:00",
    "t": "Wildwood el Bosque Salvaje",
    "c": "Cine",
@@ -409,7 +464,7 @@
    "x": "V.O. subt. 17:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "17:45",
    "t": "El mal padre",
    "c": "Cine",
@@ -420,18 +475,7 @@
    "x": "17:45"
   },
   {
-   "d": "2026-12-08",
-   "h": "17:45",
-   "t": "Ruega por nosotras",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "17:45"
-  },
-  {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "17:55",
    "t": "Wild Horse Nine",
    "c": "Cine",
@@ -442,7 +486,7 @@
    "x": "17:55 · 22:15"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "18:00",
    "t": "Ahora los suegros son ellos",
    "c": "Cine",
@@ -453,7 +497,7 @@
    "x": "18:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "18:10",
    "t": "El director",
    "c": "Cine",
@@ -464,7 +508,7 @@
    "x": "Español 18:10"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "18:15",
    "t": "El cielo es para siempre",
    "c": "Cine",
@@ -475,7 +519,7 @@
    "x": "18:15"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "18:15",
    "t": "El mal padre",
    "c": "Cine",
@@ -486,18 +530,7 @@
    "x": "Español 18:15"
   },
   {
-   "d": "2026-12-08",
-   "h": "18:25",
-   "t": "Noche de paz 2",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "18:25 · 20:40 · 22:45"
-  },
-  {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "18:30",
    "t": "El director",
    "c": "Cine",
@@ -508,7 +541,7 @@
    "x": "18:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "18:35",
    "t": "Crawlers (Arácnidos)",
    "c": "Cine",
@@ -519,9 +552,9 @@
    "x": "18:35 · V.O. subt. 20:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "19:30",
-   "t": "Cita a Ciegas con el Cine",
+   "t": "Fargo",
    "c": "Cine",
    "v": "Cines Lys",
    "p": "",
@@ -530,7 +563,7 @@
    "x": "V.O. subt. 19:30"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "19:35",
    "t": "El Mal Padre",
    "c": "Cine",
@@ -541,7 +574,7 @@
    "x": "19:35 · 22:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "19:35",
    "t": "La Bola Negra",
    "c": "Cine",
@@ -552,7 +585,7 @@
    "x": "19:35"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "20:00",
    "t": "Nebraska",
    "c": "Cine",
@@ -563,7 +596,7 @@
    "x": "20:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "20:00",
    "t": "Scrooge y los fantasmas de la Navidad",
    "c": "Cine",
@@ -574,7 +607,7 @@
    "x": "20:00"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "20:20",
    "t": "Oro Sin Ley",
    "c": "Cine",
@@ -585,7 +618,7 @@
    "x": "20:20"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "20:20",
    "t": "Oro sin ley",
    "c": "Cine",
@@ -596,7 +629,7 @@
    "x": "V.O. subt. 20:20 · 22:40"
   },
   {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "h": "20:30",
    "t": "Crawlers (Arácnidos)",
    "c": "Cine",
@@ -605,203 +638,6 @@
    "u": "https://www.sensacine.com/cines/cine/E0040/",
    "s": "abcpark",
    "x": "20:30"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "20:30",
-   "t": "Todo el mundo quiere a Bill Evans",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/todo-el-mundo-quiere-a-bill-evans-2/",
-   "s": "babel",
-   "x": "V.O. subt. 20:30 · 22:00"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "20:35",
-   "t": "Dune: Parte dos",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "20:35"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "20:35",
-   "t": "Hermanas",
-   "c": "Cine",
-   "v": "Cines Lys",
-   "p": "",
-   "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
-   "s": "lys",
-   "x": "20:35"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "20:35",
-   "t": "Noche de Paz 2",
-   "c": "Cine",
-   "v": "Cines Lys",
-   "p": "",
-   "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
-   "s": "lys",
-   "x": "V.O. subt. 20:35 · 22:35"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "20:35",
-   "t": "Wild Horse Nine",
-   "c": "Cine",
-   "v": "Cines Lys",
-   "p": "",
-   "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
-   "s": "lys",
-   "x": "V.O. subt. 20:35 · 22:35"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "21:00",
-   "t": "Próximos conciertos",
-   "c": "Música",
-   "v": "16 Toneladas",
-   "p": "",
-   "u": "https://www.16toneladas.com/",
-   "s": "16t"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "22:05",
-   "t": "Trinidad",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "22:05"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "22:10",
-   "t": "Oro sin ley",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "22:10"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "22:30",
-   "t": "I Want Your Sex",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "22:30"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "22:30",
-   "t": "Sanguine (Spieces)",
-   "c": "Cine",
-   "v": "ABC Park",
-   "p": "",
-   "u": "https://www.sensacine.com/cines/cine/E0040/",
-   "s": "abcpark",
-   "x": "22:30"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "16:00",
-   "t": "Club Kid",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/club-kid/",
-   "s": "babel",
-   "x": "V.O. subt. 16:00 · 18:15 · 22:30"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "16:00",
-   "t": "Fatherland",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/fatherland/",
-   "s": "babel",
-   "x": "V.O. subt. 16:00 · 20:15 · 22:30"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "16:00",
-   "t": "Ray Gunn",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/ray-gunn/",
-   "s": "babel",
-   "x": "V.O. subt. 16:00 · 20:30"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "16:00",
-   "t": "Ruega por nosotras",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/ruega-por-nosotras/",
-   "s": "babel",
-   "x": "Español 16:00 · 19:00"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "16:00",
-   "t": "Wild Horse Nine",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/wild-horse-nine/",
-   "s": "babel",
-   "x": "V.O. subt. 16:00 · 18:00 · 22:00"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "18:10",
-   "t": "El director",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/el-director/",
-   "s": "babel",
-   "x": "Español 18:10"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "18:15",
-   "t": "El mal padre",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/el-mal-padre/",
-   "s": "babel",
-   "x": "Español 18:15"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "20:20",
-   "t": "Oro sin ley",
-   "c": "Cine",
-   "v": "Cines Babel",
-   "p": "",
-   "u": "https://cinesbabel.com/oro-sin-ley/",
-   "s": "babel",
-   "x": "V.O. subt. 20:20 · 22:40"
   },
   {
    "d": "2026-12-09",
@@ -823,6 +659,83 @@
    "u": "https://cinesbabel.com/todo-el-mundo-quiere-a-bill-evans-2/",
    "s": "babel",
    "x": "V.O. subt. 20:30 · 22:00"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "20:35",
+   "t": "Dune: Parte dos",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "20:35"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "20:35",
+   "t": "Hermanas",
+   "c": "Cine",
+   "v": "Cines Lys",
+   "p": "",
+   "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
+   "s": "lys",
+   "x": "20:35"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "20:35",
+   "t": "Noche de Paz 2",
+   "c": "Cine",
+   "v": "Cines Lys",
+   "p": "",
+   "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
+   "s": "lys",
+   "x": "V.O. subt. 20:35 · 22:35"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "20:35",
+   "t": "Wild Horse Nine",
+   "c": "Cine",
+   "v": "Cines Lys",
+   "p": "",
+   "u": "https://www.reservaentradas.com/cine/valencia/cineslys",
+   "s": "lys",
+   "x": "V.O. subt. 20:35 · 22:35"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "22:05",
+   "t": "Trinidad",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "22:05"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "22:10",
+   "t": "Oro sin ley",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "22:10"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "22:30",
+   "t": "Sanguine (Spieces)",
+   "c": "Cine",
+   "v": "ABC Park",
+   "p": "",
+   "u": "https://www.sensacine.com/cines/cine/E0040/",
+   "s": "abcpark",
+   "x": "22:30"
   },
   {
    "d": "2026-12-10",
@@ -937,7 +850,7 @@
   {
    "d": "2026-12-10",
    "h": "20:30",
-   "t": "31",
+   "t": "Entradas",
    "c": "Música",
    "v": "16 Toneladas",
    "p": "",
@@ -969,7 +882,7 @@
   {
    "d": "2026-12-11",
    "h": "21:00",
-   "t": "Cancelado",
+   "t": "31",
    "c": "Música",
    "v": "16 Toneladas",
    "p": "",
